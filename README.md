@@ -1,36 +1,45 @@
-# Styled Personal Portfolio Website
+# Apeksha's Personal Portfolio
 
-## Project Overview
-A responsive personal portfolio website created using HTML5 and CSS3. It introduces the student, describes skills and provides a contact option.
+## Project overview
+This is a beginner personal portfolio created as a Week 1 HTML practice project for a Web Development internship. It introduces the student, lists current skills, and provides a sample contact form layout.
 
-## Technologies Used
-- HTML5
-- CSS3
-- Visual Studio Code
+## Sections
+- **Home:** Introduction and navigation.
+- **About:** Education and learning goals.
+- **Skills:** HTML, CSS, and Python.
+- **Contact:** A practice form using labels, text inputs, an email input, a textarea, and required-field validation.
 
-## Project Structure
-- index.html – Website structure and content.
-- style.css – Styling and responsive design.
-- images/ – Image assets.
-- screenshots/ – Website screenshots.
+## Files
+```text
+web-development-internship/
+├── index.html
+├── style.css
+├── README.md
+└── images/
+    └── profile-illustration.svg
+```
 
-## CSS Concepts Used
-- Element selectors
-- Class selectors
-- Hover and focus pseudo-classes
-- CSS Grid and Flexbox
-- CSS transitions and transforms
-- Media queries
-- CSS variables
-
-## Responsive Design
-Media queries adjust the layout for tablets and mobile screens. The hero section and skill cards stack vertically on smaller screens.
-
-## Setup Instructions
+## How to run
 1. Download or clone this repository.
-2. Keep index.html and style.css in the same folder.
-3. Open index.html in a web browser.
-4. Replace the sample email address with your own.
+2. Open the folder in Visual Studio Code.
+3. Open `index.html` in a web browser.
 
-## Contact
-The Email Me link opens the visitor's default email application. It does not store messages on a server.
+## HTML concepts used
+- HTML5 document structure and metadata
+- Headings and paragraphs
+- Internal navigation links and section IDs
+- Semantic elements: `header`, `nav`, `main`, `section`, and `footer`
+- Image with descriptive `alt` text
+- Form labels, inputs, textarea, button, and `required` attributes
+
+## Testing
+- Open `index.html` in a browser.
+- Click About, Skills, and Contact in the navigation.
+- Resize the browser to check the responsive layout.
+- Try submitting the form with empty fields to see browser validation.
+
+## Important note
+The contact form is a front-end demonstration only. It does not send or store messages because no server or form-handling service is connected.
+
+## Personalization before submission
+Review the name, education, skills, and project description. Add your own contact details or links only if you want them public. Replace the sample illustration with your own image if required by your internship mentor.
