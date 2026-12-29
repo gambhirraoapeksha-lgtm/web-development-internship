@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 480" role="img" aria-labelledby="title desc">
+  <title id="title">Student working on a laptop</title><desc id="desc">A friendly flat illustration of a student sitting behind a laptop with abstract plants and shapes.</desc>
+  <ellipse cx="260" cy="430" rx="190" ry="20" fill="#dce7dd"/>
+  <circle cx="260" cy="220" r="185" fill="#e7efe8"/>
+  <circle cx="390" cy="105" r="32" fill="#e9c66b" opacity=".85"/>
+  <path d="M77 355c-14-51 6-98 30-120 6 41 5 75-10 111M91 354c-3-55 18-91 48-111-1 44-12 82-36 114" fill="#9ab99f"/>
+  <path d="M440 358c-8-50 8-90 34-111 4 42-1 76-21 109M449 356c6-51 31-83 61-96-7 42-22 77-53 101" fill="#86a98e"/>
+  <path d="M184 176c0-66 36-103 81-103 51 0 83 42 83 102v45H184z" fill="#3c5145"/>
+  <path d="M202 186c0-59 24-91 64-91 43 0 66 34 66 91v53c0 52-31 87-66 87s-64-35-64-87z" fill="#c98563"/>
+  <path d="M197 185c-7-53 15-101 69-111 43-8 83 23 88 73-29-8-51-27-64-49-17 29-51 50-93 54z" fill="#35473d"/>
+  <path d="M200 188c-13 2-18 15-13 31 4 13 12 20 21 18M333 188c13 2 18 15 13 31-4 13-12 20-21 18" fill="#c98563"/>
+  <path d="M231 218c7 6 15 6 22 0M287 218c7 6 15 6 22 0" fill="none" stroke="#513d35" stroke-width="4" stroke-linecap="round"/>
+  <path d="M254 251c10 8 22 8 32 0" fill="none" stroke="#8f4f46" stroke-width="4" stroke-linecap="round"/>
+  <path d="M222 298c15 24 33 36 45 36 17 0 36-13 50-37l42 25c-8 43-38 66-91 66-52 0-84-23-91-66z" fill="#d8a75e"/>
+  <path d="M177 360c18-34 48-51 90-51 43 0 73 17 91 51l25 57H152z" fill="#537c68"/>
+  <path d="M203 365l-14 58h158l-14-58" fill="#456a55"/>
+  <rect x="145" y="337" width="230" height="130" rx="12" fill="#34483c"/>
+  <rect x="157" y="348" width="206" height="106" rx="5" fill="#f4f2e9"/>
+  <rect x="177" y="368" width="70" height="7" rx="3" fill="#9ab99f"/><rect x="177" y="384" width="125" height="5" rx="2" fill="#d4ddd3"/><rect x="177" y="397" width="104" height="5" rx="2" fill="#d4ddd3"/>
+  <rect x="177" y="416" width="44" height="23" rx="4" fill="#e9c66b"/><rect x="229" y="416" width="44" height="23" rx="4" fill="#dce9dd"/><rect x="281" y="416" width="62" height="23" rx="4" fill="#b9d0bd"/>
+  <path d="M131 467h258l-18 9H149z" fill="#26382e"/>
+  <path d="M95 120l9 20 20 9-20 9-9 20-9-20-20-9 20-9z" fill="#d7b65e" opacity=".8"/>
+</svg>
